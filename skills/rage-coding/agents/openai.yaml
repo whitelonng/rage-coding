@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rage Coding"
+  short_description: "哥布林式对话，暴怒编程。你只管压力，剩下的交给 AI（慎用）"
+  default_prompt: "用 $rage-coding 接着做刚才的任务，全部启动，能自己定的别问我，做完给我看结果。"

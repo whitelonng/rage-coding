@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1152" height="240" viewBox="0 0 192 40" shape-rendering="crispEdges" role="img" aria-labelledby="caption">
+  <title id="caption">全部启动！小哥布林的压力条拉满了。</title>
+  <defs>
+    <pattern id="grid" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#292442" d="M1 1h.5v.5H1z"/>
+    </pattern>
+    <path id="spark" d="M-2 0h2v-2h1v2h2v1H1v2H0V1h-2z"/>
+    <g id="half">
+      <path fill="#0c1020" d="M33 8H23v2h-4v3h-3v1h-4v-1H8v-1H3v4h2v4h2v3h3v2h4v2h3v4h2v3h4v2h5v1h5z"/>
+      <path fill="#329865" d="M33 10H23v2h-3v3h-2v2h-4v-1h-4v-1H6v2h2v3h2v2h3v2h4v1h2v5h2v2h3v2h5v1h4z"/>
+      <path fill="#8de54a" d="M33 10H23v2h-3v3h-2v2h-4v-1h-4v-1H6v1h2v1h3v1h4v1h3v4h2v5h2v2h3v2h8z"/>
+      <path fill="#bdfc66" d="M20 15v-3h3v-2h10v3H23v2zm-3 10v-3h2v2h3v2h-3v-1z"/>
+      <path fill="#165357" d="M10 18h4v1h2v1h2v3h-2v-1h-2v-1h-2v-1h-2z"/>
+      <path fill="#ffe28a" d="M12 24h2v3h-2z"/>
+      <path fill="#ff9145" d="M12 27h2v1h-2z"/>
+      <path fill="#328b54" d="M20 17h3v1h3v1h3v1h2v4h-8v-1h-2v-2h-1z"/>
+      <path fill="#fff8d2" d="M22 17h5v1h3v2h1v3h-7v-1h-2z"/>
+      <path fill="#181329" d="M27 18h3v5h-3zM19 14h4v1h3v1h3v1h2v1h1v3h-3v-1h-2v-1h-3v-1h-3v-1h-2z"/>
+      <path fill="#ff8560" d="M21 24h4v1h-4z"/>
+    </g>
+    <g id="shout">
+      <path d="M1 0h4v1H1v2h3v1H1v-0.5H0V1h1zM4 3.5h1V6H4v1H0V6h4z"/>
+      <path transform="translate(6)" d="M0 0h1.5v5H2V3h1V2h1v1h1v2h.5V0H7v6H6v1H4V5H3v2H1V6H0z"/>
+      <path transform="translate(14)" fill-rule="evenodd" d="M1 0h3v1h1v6H3.5V5h-2v2H0V1h1zM1.5 1v3h2V1z"/>
+      <path transform="translate(20)" fill-rule="evenodd" d="M0 0h4v1h1v3H4v1h1v2H3.5V5h-1V4h-1v3H0zM1.5 1v2H3.5V1z"/>
+      <path transform="translate(26)" d="M0 0h2v1h1v1h1V1h1V0h2v7H5.5V2.5H5v1H4V5H3V3.5H2v-1h-.5V7H0z"/>
+      <path transform="translate(37)" d="M0 0h5v1H3.5v5H5v1H0V6h1.5V1H0z"/>
+      <path transform="translate(43)" d="M0 0h5v1.5H3.3V7H1.7V1.5H0z"/>
+      <path transform="translate(49)" d="M0 0h2v5H0zM0 5.5h2V7H0z"/>
+    </g>
+  </defs>
+  <path fill="#19162f" d="M0 0h192v40H0z"/>
+  <path fill="url(#grid)" d="M0 0h192v40H0z"/>
+  <path fill="#32204b" d="M0 2l27 16L0 9zM0 35l24-12L0 39zM12 0l17 17L20 0zM50 0L39 17 60 0zM46 24l21 11v5h-7zM0 26l24-4-24 9zM192 6l-16 10 16-6zm0 28l-16-11 16 6z"/>
+  <g fill="#ff7450">
+    <use xlink:href="#spark" x="9" y="6"/>
+    <use xlink:href="#spark" x="54" y="31"/>
+    <use xlink:href="#spark" x="181" y="6"/>
+    <path d="M57 10l3-7h5zM60 12l7-3v3zM57 25l8-2v4zM10 32l-5 4-2-3z"/>
+  </g>
+  <g fill="#f6d06b">
+    <use xlink:href="#spark" x="17" y="34"/>
+    <use xlink:href="#spark" x="184" y="31"/>
+    <path d="M14 10l-2-6h3zM51 8l1-5h3zM60 15l5-1v2z"/>
+  </g>
+  <use xlink:href="#half"/>
+  <use xlink:href="#half" transform="translate(66) scale(-1 1)"/>
+  <path fill="#26182c" d="M26 26h3v-1h8v1h3v4h-1v2h-3v1h-6v-1h-3v-2h-1zM31 23h1v1h-1zm3 0h1v1h-1z"/>
+  <path fill="#fc5265" d="M29 31h2v-1h4v1h2v1h-8z"/>
+  <path fill="#fff8d2" d="M27 26h3v3h-2v-1h-1zm12 0h-3v3h2v-1h1z"/>
+  <path fill="#111024" d="M22 3h4v2h3V3h2V1h4v2h2v2h3V3h4v9H22z"/>
+  <path fill="#ff9137" d="M24 5h2v2h4V5h2V3h2v2h2v2h4V5h2v6H24z"/>
+  <path fill="#ffe565" d="M24 5h2v2h4V5h2V3h2v2h2v2h4V5h2v4H24z"/>
+  <path fill="#ff4d4d" d="M32 7h2v2h-2z"/>
+  <g transform="translate(74 8) skewX(-8) scale(2)">
+    <use xlink:href="#shout" fill="#702d4e" y="1.2"/>
+    <use xlink:href="#shout" fill="#ff6751" y=".65"/>
+    <use xlink:href="#shout" fill="#fff5d8"/>
+  </g>
+  <path fill="#0d0c20" stroke="#645283" stroke-width=".5" d="M71 28h102v6H71z"/>
+  <path fill="none" stroke-width="4" stroke-dasharray="4 1" stroke="#bcf65d" d="M72 31h40"/>
+  <path fill="none" stroke-width="4" stroke-dasharray="4 1" stroke="#ffdc60" d="M112 31h20"/>
+  <path fill="none" stroke-width="4" stroke-dasharray="4 1" stroke="#ff974d" d="M132 31h20"/>
+  <path fill="none" stroke-width="4" stroke-dasharray="4 1" stroke="#ff5546" d="M152 31h20"/>
+  <path fill="#ffe167" d="M174 24h6l-4 6h4l-9 8 2-6h-3z"/>
+</svg>
