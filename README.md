@@ -4,38 +4,51 @@
 
 ![哥布林大喊 SWARM IT！](docs/swarm-it.svg)
 
-给 Codex 写了个中文 Skill，灵感来自 xQc 直播做游戏时喊的那句 **SWARM IT！**
+看 xQc 做游戏，听他喊了半天 **SWARM IT！**
 
 换我来喊大概就是「怎么就你一个人在干活？其他人呢？？？」
 
-## 比如你在做一个赛车游戏
+给 Codex 和 Claude Code 写了个中文 Skill。
 
-> **我**　`$rage-coding` 我按了下喇叭，车怎么飞了？？？
+## 比如你在做个游戏
+
+> **我**　我就点了一下，怎么给我买了两顶帽子？？？
 >
-> **我**　全部启动！找个人修喇叭，再找个人把剩下的键都按一遍
+> **我**　全部启动！找个人修，其他人给我使劲点！
 >
 > **我**　等会儿
 >
-> **我**　飞这个留着，挺好玩的。单独给个键
+> **我**　留一个人就点一下
 >
-> **我**　哪个键你自己定，别什么事都来问我，我还在天上
+> **我**　我刚才真就点了一下
 >
-> **Codex**　先按 F 下来。以后 H 鸣笛，F 起降。
+> **AI**　你没多点。我进了五次商店，点一下买了五顶。修完再进五次，点一下买一顶，连点八下也只买一顶。
+
+「人呢」是问进度。「别停」是接着干。「全部启动」才是摇人。
+
+能摇来几个人，得看你用的工具。反正扣的都是你的额度。
 
 ## 安装
 
-在项目目录里跑一下（私有仓库需要读取权限）。
+在项目目录里挑一条跑。仓库私有期间，需要有读取权限。
+
+**Codex**
 
 ```bash
 npx skills add whitelonng/rage-coding --skill rage-coding -a codex
 ```
 
-在 Codex 里打 `$rage-coding`，后面直接说你要干嘛。
+**Claude Code**
 
-```text
-$rage-coding 那就在天上也修个停车场。入口朝哪儿你自己定，我是 Boss，我只要结果。
+```bash
+npx skills add whitelonng/rage-coding --skill rage-coding -a claude-code
 ```
 
-开了多 Agent 的话，喊「全部启动」真能叫来帮手。用的都是你的额度。
+在 [Codex](https://developers.openai.com/codex/skills/) 里用 `$rage-coding`，在 [Claude Code](https://code.claude.com/docs/en/skills) 里用 `/rage-coding`。后面直接说你要干嘛。
 
-[看看它还听得懂哪些话](skills/rage-coding/SKILL.md) · [MIT](LICENSE)
+```text
+$rage-coding 我都松开油门了，这车怎么还在加速？别废话，直接修。
+找个人开一圈再回来，别什么事都来问我。我是 Boss，我只要结果。
+```
+
+[还有哪些话能喊](skills/rage-coding/SKILL.md) · [MIT](LICENSE)
